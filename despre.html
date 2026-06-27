@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <title>Despre — Atelierul</title>
+    <link rel="stylesheet" href="stiluri/stil.css">
+  </head>
+  <body>
+
+    <nav>
+      <span class="logo">Atelierul</span>
+      <a href="index.html">Acasă</a>
+      <a href="despre.html">Despre</a>
+      <a href="contact.html">Contact</a>
+      <a href="resurse.html">Resurse</a>
+    </nav>
+
+    <header id="antet">
+      <h1>Despre Atelier</h1>
+      <p class="intro">Predau gramatică și redactare din 2020.</p>
+    </header>
+
+    <main>
+      <h2 class="titlu-sectiune">Ce predau</h2>
+      <p>La Atelier, fiecare lecție pornește de la un text și ajunge la
+         o regulă clară. Nu memorăm definiții pe de rost; le descoperim
+         împreună, prin exemple și exerciții. Elevii lucrează în ritmul
+         lor, cu sprijin constant.</p>
+      <p>Gramatica devine logică, nu o listă de excepții. Redactarea
+         devine o unealtă pe care o stăpânești, nu o corvoadă. Iar
+         literatura devine o conversație despre oameni și idei.</p>
+      <p>Lucrăm pe trei direcții: <strong>gramatică</strong> (structura
+         limbii), <strong>redactare</strong> (cum îți exprimi ideile)
+         și <strong>literatură</strong> (cum citești cu sens).</p>
+ 
+      <section id="materii">
+        <h2>Materii și niveluri</h2>
+        <p>Tabelul de mai jos arată ce poți studia, pe ce nivel,
+           câte lecții pe săptămână și în ce format.</p>
+        <table>
+          <tr>
+            <th>Materie</th>
+            <th>Nivel</th>
+            <th>Lecții/săptămână</th>
+            <th>Format</th>
+          </tr>
+          <tr>
+            <td>Gramatică</td>
+            <td>Începător</td>
+            <td>2</td>
+            <td>Grup mic</td>
+          </tr>
+          <tr>
+            <td>Gramatică</td>
+            <td>Avansat</td>
+            <td>2</td>
+            <td>Individual</td>
+          </tr>
+          <tr>
+            <td>Redactare</td>
+            <td>Intermediar</td>
+            <td>1</td>
+            <td>Grup mic</td>
+          </tr>
+          <tr>
+            <td>Literatură</td>
+            <td>Intermediar</td>
+            <td>1</td>
+            <td>Online</td>
+          </tr>
+        </table>
+        <p>Etichete:</p>
+        <div class="taguri">
+          <span class="tag">gramatică</span>
+          <span class="tag">redactare</span>
+          <span class="tag">literatură</span>
+          <span class="tag">gimnaziu</span>
+        </div>
+
+      </section>
+ 
+      <section id="metoda">
+        <h2>Metoda de lucru</h2>
+        <p>Fiecare oră are trei părți: o scurtă recapitulare, o parte
+           nouă explicată simplu, și exerciții aplicate pe loc. Așa,
+           elevul pleacă de fiecare dată cu ceva învățat temeinic.</p>
+        <p>Temele sunt scurte și țintite. Nu dăm pagini întregi de
+           exerciții mecanice, ci câteva sarcini care chiar contează.</p>
+        <ul>
+          <li>Recapitulare la început de oră</li>
+          <li>Explicație nouă, pe înțeles</li>
+          <li>Exerciții aplicate imediat</li>
+          <li>Temă scurtă și clară</li>
+        </ul>
+        <span class="buton-fals">Afla mai mult</span>
+        <div class="caseta-centru">Inscrie-te azi!</div>
+        <button onclick="alert('Bine ai venit la Atelier!')">Salută</button>
+        <button onclick="console.log('Buton apăsat')">Test consolă</button>
+        <button onclick="alert('17 module disponibile!')">Vezi modulele</button>
+        <h3 id="titlu-demo">Salut, vizitatorule!</h3> 
+        <button id="btn-schimba">Schimbă textul</button>
+        <button class="btn-reset">Înapoi la normal</button>
+        <button id="btn-logo">Schimbă logo-ul</button>
+        <p id="mesaj-tema">Mesaj ascuns deocamdată.</p> 
+        <button id="btn-tema">Aprinde mesajul</button>
+        <button id="buton-panou">Arată detaliile</button>
+        <p id="panou-info1" class="ascuns">Atelierul oferă meditații individuale și în grup.</p>
+
+        <button id="btn-deschide">Deschide</button>
+        <button id="btn-inchide">Închide</button>
+        
+        <button id="buton-pret">Vezi prețurile</button>
+        <p class="panou-pret ascuns">Prima ședință este gratuită.</p>
+
+        
+        <button id="btn-faq">Cât durează o ședință?</button>
+        <p id="raspuns-faq" class="ascuns">O ședință durează 60 de minute.</p>
+
+        <button id="buton-toggle">Deschide</button>
+        <p id="panou-info2" class="ascuns">Atelierul are peste 200 de elevi.</p>
+
+        <button id="btn-locuri">Verifică locuri</button> 
+        <p id="mesaj-locuri"></p> 
+
+        <button id="btn-numara">Înscrie un elev</button>
+        <p id="mesaj-numar">Elevi înscriși: 0</p>
+
+
+        <button id="btn-mod">Mod întunecat</button>
+
+        <p class="card-info">Gramatică</p>
+        <p class="card-info">Compunere</p>
+        <p class="card-info">Literatură</p>
+
+
+        <button class="materie">Română</button>
+        <button class="materie">Istorie</button>
+        <button class="materie">Geografie</button>
+
+        <form id="form-nume">
+          <input id="camp-nume" placeholder="Scrie numele tău">
+          <input id="camp-email" placeholder="Adresa ta de email">
+          <button>Trimite</button>
+        </form>
+
+        <p id="raspuns-nume"></p>
+
+        
+
+        <form id="form-news">
+          <input id="camp-news" placeholder="Emailul tău">
+          <button>Abonează-mă</button>
+        </form>        
+        <p id="raspuns-news"></p>
+
+      </section>
+
+
+
+
+      <section id="inscriere">
+        <h2>Înscrie-te la curs</h2>
+        <button id="btn-detalii">Detalii curs</button>
+        <p id="panou-detalii" class="ascuns">Cursul durează 10 săptămâni, gratuit.</p>
+        <input id="camp-elev" placeholder="Numele tău">
+        <button id="btn-inscrie">Înscrie</button>
+        <p id="mesaj-inscriere"></p>
+        <h3>Înscriși:</h3>
+        <ul id="lista-elevi"></ul>
+        <button id="btn-sterge">Șterge lista</button>
+      </section>
+
+
+
+
+      <section id="layout-demo">   
+        <h2>Cum lucrăm</h2>   
+        <div class="doua-coloane">
+          <div class="coloana-mica">
+            <p>Pași</p>
+          </div>
+          <div class="coloana-mare">
+            <p>Conținutul principal al lecției apare aici, în
+               coloana lată. Bara din stânga rămâne îngustă.</p>
+          </div>  
+        </div>   
+      </section>  
+      
+      
+      <section id="carduri">   
+        <h2>Trei motive</h2>   
+        <div class="rand-carduri">   
+          <div class="mini-card">Lecții clare si nemaiintalnite pana acum. Da click sa vezi ce zic
+            <span class="insigna">NOU</span>
+          </div>   
+          <div class="mini-card evidentiat">Ritm propriu</div>   
+          <div class="mini-card">Cel mai tare sprijin pe care elevul il poate obtine de la un profesor implicat, care stie sa lucreze cu elevi neimplicati :)</div>   
+        </div>  
+      </section>
+
+
+ 
+      <section id="program">
+        <h2>Program</h2>
+        <p class="zi">Luni–Vineri: 16:00–20:00</p>
+        <p class="zi">Sâmbătă: 10:00–14:00</p>
+      </section>
+    </main>
+
+
+    <footer>
+      <p>Contact: profesor@exemplu.ro</p>
+    </footer>
+
+
+    <a href="contact.html" class="buton-plutitor">Scrie-ne!</a>
+
+    <script src="scripturi/script.js"></script>
+  </body>
+</html>
